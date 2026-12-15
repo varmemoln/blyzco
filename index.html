@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Veronika Apkalikova, multidisciplinary designer. Selected projects and information.">
+  <link rel="icon" href="./assets/logo.png" type="image/png">
+  <title>Veronika Apkalikova</title>
+  <link rel="preload" href="./assets/neutral-face-bold.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="./assets/portrait.webp" as="image" imagesrcset="./assets/portrait.webp 1x, ./assets/portrait@2x.webp 2x">
+  <link rel="stylesheet" href="./css/site.css">
+  <script src="./js/work-data.js" defer></script>
+  <script src="./js/projects.js" defer></script>
+  <script src="./js/dot-layouts.js" defer></script>
+  <script src="./js/dots.js" defer></script>
+  <script src="./js/project-scroll.js" defer></script>
+  <script src="./js/navigation.js" defer></script>
+  <script src="./js/responsive-data.js" defer></script>
+  <script src="./js/responsive.js" defer></script>
+</head>
+<body>
+  <div class="site" id="site">
+    <div class="projects-header-background" aria-hidden="true"></div>
+    <header class="site-header" id="site-header">
+      <a class="logo" href="./index.html" data-route="home" aria-label="Home">
+        <img src="./assets/logo.png" srcset="./assets/logo.png 1x, ./assets/logo@2x.png 2x" alt="" width="65" height="65">
+      </a>
+      <h1 class="catalog-heading neutral" data-heading="projects" hidden>Selected projects</h1>
+      <h1 class="catalog-heading neutral" data-heading="archive" hidden>Visual archive</h1>
+    </header>
+
+    <svg class="dots" id="dots" aria-hidden="true" focusable="false"></svg>
+
+    <main id="main">
+      <section class="home screen" id="home" aria-label="Home">
+        <div class="home-intro">
+          <h1 class="neutral">Veronika Apkalikova</h1>
+          <p>— multidisciplinary designer working across graphic design, visual identity, digital and physical media.</p>
+        </div>
+        <div class="home-divider divider" aria-hidden="true"></div>
+        <div class="home-dot-area" id="home-dot-area" aria-hidden="true"></div>
+        <nav class="home-nav" aria-label="Portfolio">
+          <a class="home-nav-projects" href="#selected-projects" data-route="projects"><b>(01)</b> Selected projects</a>
+          <a class="home-nav-archive" href="#visual-archive" data-route="archive"><b>(02)</b> Visual archive</a>
+          <a class="home-nav-info" href="#information" data-route="information"><b>(03)</b> Information</a>
+        </nav>
+        <img class="home-portrait" src="./assets/portrait.webp"
+          srcset="./assets/portrait.webp 1x, ./assets/portrait@2x.webp 2x"
+          width="326" height="365" alt="Veronika Apkalikova" fetchpriority="high">
+      </section>
+
+      <section class="information screen" id="information" aria-label="Information" hidden>
+        <div class="information-dot-area" id="information-dot-area" aria-hidden="true"></div>
+        <div class="resume-copy" id="resume-copy" lang="ru" hidden>
+          <section class="resume-column resume-about">
+            <h2 lang="en">About</h2>
+            <p>Мультидисциплинарный дизайнер. <br>Работаю с&nbsp;айдентикой, цифровыми <br>и&nbsp;печатными носителями. Типографика, <br>плакатный дизайн и&nbsp;экспериментальная <br>графика. Совмещаю коммерческую практику <br>с&nbsp;самостоятельными творческими <br>проектами.</p>
+          </section>
+          <section class="resume-column resume-skills">
+            <h2 lang="en">Skills</h2>
+            <ul>
+              <li>// Разработка визуальных концепций и&nbsp;айдентики</li>
+              <li>// Типографика и&nbsp;плакатный дизайн</li>
+              <li>// Визуальные коммуникации</li>
+              <li>// Веб-дизайн</li>
+              <li>// Оформление мероприятий</li>
+              <li>// Полиграфия и&nbsp;предпечатная подготовка</li>
+              <li>// Дизайн социальных сетей</li>
+              <li>// Редакционный дизайн и&nbsp;вёрстка</li>
+              <li>// Дизайн сувенирной продукции</li>
+              <li>// Обработка изображений</li>
+            </ul>
+          </section>
+          <section class="resume-column resume-tools">
+            <h2 lang="en">Tools</h2>
+            <ul>
+              <li>// Figma</li>
+              <li>// Adobe Illustrator</li>
+              <li>// Adobe Photoshop</li>
+              <li>// Adobe InDesign</li>
+              <li>// Adobe After Effects (basic)</li>
+              <li>// Обработка и&nbsp;генерация изображений</li>
+              <li>// Работа с&nbsp;генеративным ИИ</li>
+            </ul>
+          </section>
+        </div>
+        <div class="information-profile">
+          <img class="information-portrait" src="./assets/portrait-information.webp"
+            srcset="./assets/portrait-information.webp 1x, ./assets/portrait-information@2x.webp 2x"
+            width="93" height="104" alt="Veronika Apkalikova">
+          <a class="resume-link neutral" href="#information/resume" data-route="resume">resume</a>
+          <a class="resume-link neutral" href="#information" data-route="information" data-resume-back hidden>back</a>
+        </div>
+        <footer class="information-contacts">
+          <a href="https://t.me/varmemoln"><b>(01) tg — </b>@varmemoln</a>
+          <a href="https://t.me/blyzco"><b>(02) tgch — </b>@blyzco</a>
+          <a href="mailto:apkalikova10@gmail.com"><b>(<span id="mail-number">02</span>) mail — </b>@apkalikova10@gmail.com</a>
+        </footer>
+      </section>
+
+      <section class="catalog projects" id="projects" aria-label="Selected projects" hidden>
+        <div id="project-list"></div>
+        <nav class="catalog-footer" aria-label="Selected projects navigation">
+          <a class="catalog-up neutral" href="#selected-projects" data-up>UP</a>
+          <a class="catalog-next neutral" href="#visual-archive" data-route="archive">Visual archive</a>
+        </nav>
+      </section>
+
+      <section class="catalog archive" id="archive" aria-label="Visual archive" hidden>
+        <div id="archive-list"></div>
+        <nav class="catalog-footer archive-footer" aria-label="Visual archive navigation">
+          <a class="catalog-up neutral" href="#visual-archive" data-up>UP</a>
+          <a class="catalog-next neutral" href="#selected-projects" data-route="projects">Selected projects</a>
+        </nav>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
